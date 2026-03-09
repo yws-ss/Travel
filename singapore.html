@@ -21,7 +21,10 @@
         1: {
           title: "Day 1：獅城雙秀之夜",
           events: [
-            { id: "d1-1", time: "13:00", title: "抵達樟宜機場", type: "transport", desc: "下飛機後入境。叫 Grab 前往飯店放行李。", icon: React.createElement(Plane, {size: 16}) },
+            { id: "d1-1", time: "13:00", title: "抵達樟宜機場", type: "transport", desc: "下飛機後入境。叫 Grab 前往飯店放行李。", icon: React.createElement(Plane, {size: 16}), directions: [
+              { from: "從第一航廈 (T1)", steps: "入境後在 Arrival Hall (L1) 直走，即可直通星耀樟宜北入口，步行約 2-3 分鐘。" },
+              { from: "從第三航廈 (T3)", steps: "前往 Departure Hall (L2)，往 Crowne Plaza 方向走，經 Link Bridge 連通道步行約 5-10 分鐘抵達。" }
+            ] },
             { id: "d1-2", time: "15:30", title: "飯店 Check-in 休息", type: "stay", desc: "位於烏節路的 Voco 飯店。", icon: React.createElement(MapPin, {size: 16}) },
             { id: "d1-3", time: "16:30", title: "魚尾獅公園打卡", type: "camera", desc: "傍晚先到魚尾獅公園拍照，此時光線最漂亮。", imageUrl: "https://images.unsplash.com/photo-1600664356348-10686526af4f?w=640&fit=crop&q=80", icon: React.createElement(Camera, {size: 16}) },
             { id: "d1-4", time: "17:30", title: "老巴剎晚餐 (沙嗲街)", type: "food", desc: "從魚尾獅散步前往。趁人潮還沒擠滿前先吃晚餐，必點沙嗲串與叻沙。", imageUrl: "https://plus.unsplash.com/premium_photo-1769789257716-8dfe6899aa8e?w=640&fit=crop&q=80", icon: React.createElement(Utensils, {size: 16}) },

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>新加坡家族大冒險</title>
+  <title>新加坡家族旅行</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
   <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
@@ -20,51 +20,52 @@
       const itineraryData = {
         1: {
           title: "Day 1：獅城雙秀之夜",
-          mascotTalk: "今天晚上超級精彩！吃完烤肉串後，我們要去看水舞秀和發光大樹喔！🦁✨",
           events: [
-            { id: "d1-1", time: "13:00", title: "抵達樟宜機場", type: "transport", desc: "下飛機後入境。叫 Grab 前往飯店放行李。", kidMission: "幫忙大人數數看，我們總共有幾個行李箱呢？🎒", icon: React.createElement(Plane, {size: 16}) },
-            { id: "d1-2", time: "15:30", title: "飯店 Check-in 休息", type: "stay", desc: "位於烏節路的 Voco 飯店。", kidMission: "在房間找找看，自己的床在哪裡？試躺一下充飽電！🛏️", icon: React.createElement(MapPin, {size: 16}) },
-            { id: "d1-3", time: "16:30", title: "魚尾獅公園打卡", type: "camera", desc: "傍晚先到魚尾獅公園拍照，此時光線最漂亮。", imageUrl: "https://images.unsplash.com/photo-1600664356348-10686526af4f?w=640&fit=crop&q=80", kidMission: "挑戰拍一張「嘴巴接住魚尾獅噴水」的搞笑照片！📸", icon: React.createElement(Camera, {size: 16}) },
-            { id: "d1-4", time: "17:30", title: "老巴剎晚餐 (沙嗲街)", type: "food", desc: "從魚尾獅散步前往。趁人潮還沒擠滿前先吃晚餐，必點沙嗲串與叻沙。", imageUrl: "https://plus.unsplash.com/premium_photo-1769789257716-8dfe6899aa8e?w=640&fit=crop&q=80", kidMission: "找找看這個像大帳篷的建築物！今晚你敢挑戰吃幾串甜甜的烤肉？🍢", icon: React.createElement(Utensils, {size: 16}) },
-            { id: "d1-5", time: "20:00", title: "第一場秀：金沙水舞秀", type: "show", desc: "吃飽後前往金沙購物中心門口看 20:00 的 Spectra 水舞秀。", imageUrl: "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=640&fit=crop&q=80", kidMission: "睜大眼睛看！噴泉裡面的水柱，有沒有變成漂亮的光影圖案？⛲", icon: React.createElement(Sun, {size: 16}) },
-            { id: "d1-6", time: "20:45", title: "第二場秀：世界樹燈光秀", type: "show", desc: "看完水舞後，吹著冷氣穿過金沙酒店，前往後方的濱海灣花園看燈光秀。", imageUrl: "https://images.unsplash.com/photo-1516496636080-14fb876e029d?w=640&fit=crop&q=80", kidMission: "終極任務：大家一起躺在地上，看著發光的大樹隨著音樂跳舞！🌳✨", icon: React.createElement(Moon, {size: 16}) }
+            { id: "d1-1", time: "13:00", title: "抵達樟宜機場", type: "transport", desc: "下飛機後入境。叫 Grab 前往飯店放行李。", icon: React.createElement(Plane, {size: 16}) },
+            { id: "d1-2", time: "15:30", title: "飯店 Check-in 休息", type: "stay", desc: "位於烏節路的 Voco 飯店。", icon: React.createElement(MapPin, {size: 16}) },
+            { id: "d1-3", time: "16:30", title: "魚尾獅公園打卡", type: "camera", desc: "傍晚先到魚尾獅公園拍照，此時光線最漂亮。", imageUrl: "https://images.unsplash.com/photo-1600664356348-10686526af4f?w=640&fit=crop&q=80", icon: React.createElement(Camera, {size: 16}) },
+            { id: "d1-4", time: "17:30", title: "老巴剎晚餐 (沙嗲街)", type: "food", desc: "從魚尾獅散步前往。趁人潮還沒擠滿前先吃晚餐，必點沙嗲串與叻沙。", imageUrl: "https://plus.unsplash.com/premium_photo-1769789257716-8dfe6899aa8e?w=640&fit=crop&q=80", icon: React.createElement(Utensils, {size: 16}) },
+            { id: "d1-5", time: "20:00", title: "第一場秀：金沙水舞秀", type: "show", desc: "吃飽後前往金沙購物中心門口看 20:00 的 Spectra 水舞秀。", imageUrl: "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=640&fit=crop&q=80", icon: React.createElement(Sun, {size: 16}) },
+            { id: "d1-6", time: "20:45", title: "第二場秀：世界樹燈光秀", type: "show", desc: "看完水舞後，吹著冷氣穿過金沙酒店，前往後方的濱海灣花園看燈光秀。", imageUrl: "https://images.unsplash.com/photo-1516496636080-14fb876e029d?w=640&fit=crop&q=80", icon: React.createElement(Moon, {size: 16}) }
           ]
         },
         2: {
           title: "Day 2：聖淘沙大冒險",
-          mascotTalk: "準備好了嗎？今天我們要去看大鯊魚，還要當賽車手喔！🏎️🦈",
           events: [
-            { id: "d2-1", time: "08:30", title: "亞坤咖椰吐司早餐", type: "food", desc: "吃道地新式早餐。ION Orchard 百貨分店。", imageUrl: "https://plus.unsplash.com/premium_photo-1695028377773-e3673040f2cc?w=640&fit=crop&q=80", kidMission: "挑戰把吐司沾著半熟蛋一起吃吃看，超好吃的！🥚🍞", icon: React.createElement(Utensils, {size: 16}) },
-            { id: "d2-2", time: "09:30", title: "出發聖淘沙歡樂島", type: "transport", desc: "叫 Grab 直接開進聖淘沙。", kidMission: "在車上注意看窗外，看到海的時候大喊「看到海了」！🌊", icon: React.createElement(Car, {size: 16}) },
-            { id: "d2-3", time: "10:00", title: "S.E.A. 海底世界", type: "fun", desc: "全室內冷氣，看各式各樣的海洋生物。", imageUrl: "https://plus.unsplash.com/premium_photo-1682091915937-82cd2af226ed?w=640&fit=crop&q=80", kidMission: "尋寶任務：找找看有沒有長得像「尼莫」的小丑魚！🐠", icon: React.createElement(MapPin, {size: 16}) },
-            { id: "d2-4", time: "12:30", title: "馬來西亞美食街", type: "food", desc: "在室內美食街挑選自己喜歡的午餐。", kidMission: "選一樣自己最想吃的午餐，並自己端到座位上！🍛", icon: React.createElement(Utensils, {size: 16}) },
-            { id: "d2-5", time: "14:00", title: "聖淘沙斜坡滑車", type: "fun", desc: "小孩放電必備！自己控制滑車下山。", imageUrl: "https://plus.unsplash.com/premium_photo-1697729420937-0ecb0ddb6e85?w=640&fit=crop&q=80", kidMission: "戴好安全帽，當個勇敢的賽車手，安全衝過終點線！🏎️💨", icon: React.createElement(Sun, {size: 16}) },
-            { id: "d2-6", time: "17:00", title: "前往克拉碼頭", type: "transport", desc: "離開聖淘沙，前往克拉碼頭。", kidMission: "搭車休息一下，準備迎接晚上的大餐！💤", icon: React.createElement(Car, {size: 16}) },
-            { id: "d2-7", time: "19:30", title: "珍寶海鮮大餐", type: "food", desc: "慶功宴！記得點辣椒螃蟹、炸饅頭 (Riverside Point 預約店)。", imageUrl: "https://images.unsplash.com/photo-1720941001909-8523818a4a98?w=640&fit=crop&q=80", kidMission: "任務：用炸的黃金小饅頭，沾螃蟹的醬汁吃！🦀😋", icon: React.createElement(Utensils, {size: 16}) }
+            { id: "d2-1", time: "08:30", title: "亞坤咖椰吐司早餐", type: "food", desc: "吃道地新式早餐。ION Orchard 百貨分店。", imageUrl: "https://plus.unsplash.com/premium_photo-1695028377773-e3673040f2cc?w=640&fit=crop&q=80", icon: React.createElement(Utensils, {size: 16}) },
+            { id: "d2-2", time: "09:30", title: "出發聖淘沙", type: "transport", desc: "叫 Grab 直接開進聖淘沙。", icon: React.createElement(Car, {size: 16}) },
+            { id: "d2-3", time: "10:00", title: "聖淘沙斜坡滑車", type: "fun", desc: "趁早上人少先衝滑車！自己控制滑車下山。", imageUrl: "https://plus.unsplash.com/premium_photo-1697729420937-0ecb0ddb6e85?w=640&fit=crop&q=80", icon: React.createElement(Sun, {size: 16}) },
+            { id: "d2-4", time: "12:00", title: "馬來西亞美食街", type: "food", desc: "在室內美食街挑選午餐。", icon: React.createElement(Utensils, {size: 16}) },
+            { id: "d2-5a", time: "14:00", title: "🅰️ S.E.A. 海洋館", type: "fun", desc: "【A 組】全室內冷氣，各式海洋生物。適合帶小小孩的家庭。", imageUrl: "https://plus.unsplash.com/premium_photo-1682091915937-82cd2af226ed?w=640&fit=crop&q=80", icon: React.createElement(MapPin, {size: 16}) },
+            { id: "d2-5b", time: "14:00", title: "🅱️ 新加坡環球影城", type: "fun", desc: "【B 組】同時段分組行動！刺激遊樂設施與主題園區，適合大孩子和大人。", imageUrl: "https://images.unsplash.com/photo-1600664356348-10686526af4f?w=640&fit=crop&q=80", icon: React.createElement(Star, {size: 16}) },
+            { id: "d2-6", time: "18:00", title: "搭纜車離開聖淘沙", type: "transport", desc: "⏰ 最晚 18:00 離開！兩組會合後搭纜車到怡豐城 (VivoCity)，再叫 Grab 前往克拉碼頭。", icon: React.createElement(Car, {size: 16}) },
+            { id: "d2-7", time: "18:45", title: "克拉碼頭河畔散步", type: "camera", desc: "沿著新加坡河散步，欣賞彩色建築和河畔風光。", imageUrl: "https://images.unsplash.com/photo-1533629474297-061d8e0e4e0f?w=640&fit=crop&q=80", icon: React.createElement(Camera, {size: 16}) },
+            { id: "d2-8", time: "19:30", title: "珍寶海鮮大餐", type: "food", desc: "記得點辣椒螃蟹、炸饅頭 (Riverside Point 預約 19:30)。", imageUrl: "https://images.unsplash.com/photo-1720941001909-8523818a4a98?w=640&fit=crop&q=80", icon: React.createElement(Utensils, {size: 16}) }
           ]
         },
         3: {
           title: "Day 3：探險與動物之夜",
-          mascotTalk: "今天晚上我們要去黑黑的森林裡找動物，記得帶上你的勇氣！🦉🌙",
           events: [
-            { id: "d3-1", time: "09:30", title: "小印度區彩虹屋", type: "shopping", desc: "參觀印度廟，去 Mustafa Centre 買伴手禮。", imageUrl: "https://images.unsplash.com/photo-1608005347570-57faf05a5aa4?w=640&fit=crop&q=80", kidMission: "在路上找找看，有沒有看到穿著美麗傳統服裝(紗麗)的人？👗", icon: React.createElement(ShoppingBag, {size: 16}) },
-            { id: "d3-2", time: "11:30", title: "哈芝巷塗鴉街", type: "camera", desc: "逛逛充滿異國風情的彩繪巷弄。", imageUrl: "https://plus.unsplash.com/premium_photo-1697729417131-590adfb22068?w=640&fit=crop&q=80", kidMission: "找一面你最喜歡的彩繪牆，擺一個最酷的姿勢拍照！🎨", icon: React.createElement(Camera, {size: 16}) },
-            { id: "d3-3", time: "13:00", title: "天天海南雞飯", type: "food", desc: "位於麥士威熟食中心。", imageUrl: "https://plus.unsplash.com/premium_photo-1667807522175-bc48128e951e?w=640&fit=crop&q=80", kidMission: "比賽看誰能把盤子裡的雞肉和飯吃得最乾淨！🍚🐔", icon: React.createElement(Utensils, {size: 16}) },
-            { id: "d3-4", time: "14:30", title: "牛車水尋寶", type: "camera", desc: "逛「寶塔街」買平價紀念品。", imageUrl: "https://images.unsplash.com/photo-1628058703924-09a400fab694?w=640&fit=crop&q=80", kidMission: "用大人給的零用錢，挑選一個最喜歡的磁鐵或小玩具！🎁", icon: React.createElement(MapPin, {size: 16}) },
-            { id: "d3-5", time: "16:00", title: "吃冰涼下午茶", type: "food", desc: "在牛車水吃傳統雪花冰休息 (味香園)。", kidMission: "吃一大口冰涼的雪花冰，把早上的熱氣都趕走！🍧", icon: React.createElement(Coffee, {size: 16}) },
-            { id: "d3-6", time: "17:15", title: "前進夜間動物園", type: "transport", desc: "從牛車水叫 Grab 前往動物園。", kidMission: "在車上猜拳，贏的人可以決定等一下要先看哪種動物！🐘", icon: React.createElement(Car, {size: 16}) },
-            { id: "d3-7", time: "19:15", title: "夜探動物森林", type: "fun", desc: "搭乘導覽車，在黑夜中尋找動物。", imageUrl: "https://plus.unsplash.com/premium_photo-1700694170362-1a69ce85c546?w=640&fit=crop&q=80", kidMission: "終極任務：在黑黑的森林裡，睜大眼睛找找有沒有大象或老虎！🐅👀", icon: React.createElement(Sun, {size: 16}) }
+            { id: "d3-1", time: "09:30", title: "小印度區", type: "shopping", desc: "參觀印度廟，去 Mustafa Centre 買伴手禮。", imageUrl: "https://images.unsplash.com/photo-1608005347570-57faf05a5aa4?w=640&fit=crop&q=80", icon: React.createElement(ShoppingBag, {size: 16}) },
+            { id: "d3-2", time: "11:30", title: "哈芝巷塗鴉街", type: "camera", desc: "充滿異國風情的彩繪巷弄。", imageUrl: "https://plus.unsplash.com/premium_photo-1697729417131-590adfb22068?w=640&fit=crop&q=80", icon: React.createElement(Camera, {size: 16}) },
+            { id: "d3-3", time: "13:00", title: "天天海南雞飯", type: "food", desc: "位於麥士威熟食中心。", imageUrl: "https://plus.unsplash.com/premium_photo-1667807522175-bc48128e951e?w=640&fit=crop&q=80", icon: React.createElement(Utensils, {size: 16}) },
+            { id: "d3-4", time: "14:30", title: "牛車水", type: "camera", desc: "逛「寶塔街」買平價紀念品。", imageUrl: "https://images.unsplash.com/photo-1628058703924-09a400fab694?w=640&fit=crop&q=80", icon: React.createElement(MapPin, {size: 16}) },
+            { id: "d3-5", time: "16:00", title: "下午茶", type: "food", desc: "在牛車水吃傳統雪花冰休息 (味香園)。", icon: React.createElement(Coffee, {size: 16}) },
+            { id: "d3-6", time: "17:15", title: "前往夜間動物園", type: "transport", desc: "從牛車水叫 Grab 前往動物園。", icon: React.createElement(Car, {size: 16}) },
+            { id: "d3-7", time: "19:15", title: "夜間動物園", type: "fun", desc: "搭乘導覽車，在黑夜中觀賞動物。", imageUrl: "https://plus.unsplash.com/premium_photo-1700694170362-1a69ce85c546?w=640&fit=crop&q=80", icon: React.createElement(Sun, {size: 16}) }
           ]
         },
         4: {
-          title: "Day 4：超大瀑布與回程",
-          mascotTalk: "準備回家囉！今天要去機場看全新加坡最大的室內瀑布！✈️💧",
+          title: "Day 4：星耀樟宜與回程",
           events: [
-            { id: "d4-1", time: "09:30", title: "整理行李退房", type: "stay", desc: "享受悠閒早晨，整理行李。", kidMission: "檢查自己的玩具和娃娃，有沒有不小心忘在飯店？🧸", icon: React.createElement(MapPin, {size: 16}) },
-            { id: "d4-2", time: "10:30", title: "前往星耀樟宜", type: "transport", desc: "帶著行李移動到機場。", kidMission: "在路上回想一下，這幾天哪一個行程最好玩？🚗", icon: React.createElement(Plane, {size: 16}) },
-            { id: "d4-3", time: "11:00", title: "尋找超級大瀑布", type: "shopping", desc: "在機場看世界樹瀑布，買斑斕蛋糕、鹹蛋魚皮。", imageUrl: "https://images.unsplash.com/photo-1709754954376-d47c56ac0dd5?w=640&fit=crop&q=80", kidMission: "找找看機場裡那個從天上掉下來的超級大瀑布！😲💦", icon: React.createElement(ShoppingBag, {size: 16}) },
-            { id: "d4-4", time: "12:00", title: "漢堡大餐獎勵", type: "food", desc: "吃 Shake Shack 漢堡當最後一餐。", kidMission: "因為這幾天表現很棒，獎勵自己吃一個美味的漢堡或薯條！🍔🍟", icon: React.createElement(Utensils, {size: 16}) },
-            { id: "d4-5", time: "14:25", title: "搭機回可愛的家", type: "transport", desc: "帶著滿滿回憶回家 (CI754)。", kidMission: "跟新加坡說掰掰，在飛機上乖乖睡個覺就到家囉！✈️👋", icon: React.createElement(Plane, {size: 16}) }
+            { id: "d4-1", time: "09:30", title: "整理行李退房", type: "stay", desc: "享受悠閒早晨，整理行李。", icon: React.createElement(MapPin, {size: 16}) },
+            { id: "d4-2", time: "10:30", title: "前往星耀樟宜", type: "transport", desc: "帶著行李移動到機場。", icon: React.createElement(Plane, {size: 16}) },
+            { id: "d4-3", time: "11:00", title: "星耀樟宜瀑布 & 採買", type: "shopping", desc: "看匯豐銀行雨漩渦，買斑斕蛋糕、鹹蛋魚皮。", imageUrl: "https://images.unsplash.com/photo-1709754954376-d47c56ac0dd5?w=640&fit=crop&q=80", icon: React.createElement(ShoppingBag, {size: 16}), directions: [
+              { from: "從第一航廈 (T1)", steps: "入境後在 Arrival Hall (L1) 直走，即可直通星耀樟宜北入口，步行約 2-3 分鐘。" },
+              { from: "從第三航廈 (T3)", steps: "前往 Departure Hall (L2)，往 Crowne Plaza 方向走，經 Link Bridge 連通道步行約 5-10 分鐘抵達。" }
+            ] },
+            { id: "d4-4", time: "12:00", title: "Shake Shack 午餐", type: "food", desc: "吃 Shake Shack 漢堡當最後一餐。", icon: React.createElement(Utensils, {size: 16}) },
+            { id: "d4-5", time: "14:25", title: "搭機回家", type: "transport", desc: "帶著滿滿回憶回家 (CI754)。", icon: React.createElement(Plane, {size: 16}) }
           ]
         }
       };
@@ -75,7 +76,7 @@
             <div className="absolute inset-0 opacity-40 bg-cover bg-center mix-blend-overlay" style={{ backgroundImage: 'url("https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=800&fit=crop&q=80")' }}></div>
             <div className="relative z-10">
               <div className="inline-block bg-white/20 backdrop-blur-md px-4 py-1 rounded-full text-xs font-bold mb-3 border border-white/40">🇸🇬 Singapore Family Trip</div>
-              <h1 className="text-3xl sm:text-4xl font-black mb-2 drop-shadow-md tracking-wide">新加坡家族大冒險</h1>
+              <h1 className="text-3xl sm:text-4xl font-black mb-2 drop-shadow-md tracking-wide">新加坡家族旅行</h1>
               <div className="text-blue-50 text-base font-medium drop-shadow flex items-center justify-center space-x-2">
                 <span>👨‍👩‍👧‍👦 8大 3小</span><span>•</span><span>☀️ 4天 3夜</span>
               </div>
@@ -89,10 +90,6 @@
                 <div key={dayKey} className="bg-white rounded-3xl p-5 shadow-sm border-2 border-blue-100 relative overflow-hidden">
                   <div className="absolute top-0 right-0 bg-yellow-400 text-yellow-900 font-black px-4 py-1 rounded-bl-2xl text-sm">DAY {dayKey}</div>
                   <h2 className="text-xl sm:text-2xl font-black text-blue-800 mb-3 mt-2 border-b-2 border-blue-50 pb-2">{day.title}</h2>
-                  <div className="bg-blue-50 rounded-xl p-3 mb-5 flex items-center">
-                    <div className="text-2xl mr-2">🦁</div>
-                    <div className="text-xs font-bold text-blue-800 leading-relaxed">{day.mascotTalk}</div>
-                  </div>
                   <div className="relative border-l-2 border-blue-100 ml-2 space-y-5">
                     {day.events.map((event) => (
                       <div key={event.id} className="relative pl-5">
@@ -108,13 +105,19 @@
                           <h3 className="font-bold text-gray-800 text-base">{event.title}</h3>
                         </div>
                         <p className="text-gray-500 text-xs sm:text-sm mb-2 leading-relaxed">{event.desc}</p>
-                        <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-2.5 flex items-start mt-1">
-                          {React.createElement(Smile, {size: 14, className: "text-orange-500 mt-0.5 mr-1.5 flex-shrink-0"})}
-                          <div>
-                            <div className="text-[10px] font-bold text-orange-600 mb-0.5">小隊員任務 ⭐</div>
-                            <div className="text-xs sm:text-sm text-gray-700 font-bold leading-tight">{event.kidMission}</div>
+                        {event.directions && (
+                          <div className="bg-teal-50 border border-teal-200 rounded-lg p-3 mt-1 mb-1">
+                            <div className="text-xs font-bold text-teal-700 mb-2 flex items-center">
+                              {React.createElement(MapPin, {size: 12, className: "mr-1"})} 怎麼走到這裡？
+                            </div>
+                            {event.directions.map((d, i) => (
+                              <div key={i} className={`text-xs sm:text-sm leading-relaxed ${i > 0 ? 'mt-2 pt-2 border-t border-teal-100' : ''}`}>
+                                <span className="font-bold text-teal-800">{d.from}：</span>
+                                <span className="text-gray-600">{d.steps}</span>
+                              </div>
+                            ))}
                           </div>
-                        </div>
+                        )}
                       </div>
                     ))}
                   </div>

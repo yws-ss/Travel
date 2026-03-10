@@ -14,7 +14,7 @@
 <body>
   <div id="root"></div>
   <script type="text/babel">
-    const { MapPin, Utensils, Camera, ShoppingBag, Sun, Moon, Plane, Car, Coffee, Star, Smile, Image: ImageIcon } = LucideReact;
+    const { MapPin, Utensils, Camera, ShoppingBag, Sun, Moon, Plane, Car, Coffee, Star, Smile, Image: ImageIcon, ExternalLink } = LucideReact;
 
     const ItineraryPoster = () => {
       const itineraryData = {
@@ -26,36 +26,36 @@
               { from: "從第三航廈 (T3)", steps: "前往 Departure Hall (L2)，往 Crowne Plaza 方向走，經 Link Bridge 連通道步行約 5-10 分鐘抵達。" }
             ] },
             { id: "d1-2", time: "15:30", title: "飯店 Check-in 休息", type: "stay", desc: "位於烏節路的 Voco 飯店。", icon: React.createElement(MapPin, {size: 16}) },
-            { id: "d1-3", time: "16:30", title: "魚尾獅公園打卡", type: "camera", desc: "傍晚先到魚尾獅公園拍照，此時光線最漂亮。", imageUrl: "https://images.unsplash.com/photo-1600664356348-10686526af4f?w=640&fit=crop&q=80", icon: React.createElement(Camera, {size: 16}) },
-            { id: "d1-4", time: "17:30", title: "老巴剎晚餐 (沙嗲街)", type: "food", desc: "從魚尾獅散步前往。趁人潮還沒擠滿前先吃晚餐，必點沙嗲串與叻沙。", imageUrl: "https://plus.unsplash.com/premium_photo-1769789257716-8dfe6899aa8e?w=640&fit=crop&q=80", icon: React.createElement(Utensils, {size: 16}) },
-            { id: "d1-5", time: "20:00", title: "第一場秀：金沙水舞秀", type: "show", desc: "吃飽後前往金沙購物中心門口看 20:00 的 Spectra 水舞秀。", imageUrl: "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=640&fit=crop&q=80", icon: React.createElement(Sun, {size: 16}) },
-            { id: "d1-6", time: "20:45", title: "第二場秀：世界樹燈光秀", type: "show", desc: "看完水舞後，吹著冷氣穿過金沙酒店，前往後方的濱海灣花園看燈光秀。", imageUrl: "https://images.unsplash.com/photo-1516496636080-14fb876e029d?w=640&fit=crop&q=80", icon: React.createElement(Moon, {size: 16}) }
+            { id: "d1-3", time: "16:30", title: "魚尾獅公園打卡", type: "camera", desc: "傍晚先到魚尾獅公園拍照，此時光線最漂亮。", imageUrl: "https://images.unsplash.com/photo-1600664356348-10686526af4f?w=640&fit=crop&q=80", icon: React.createElement(Camera, {size: 16}), mapUrl: "https://maps.google.com/?q=Merlion+Park+Singapore" },
+            { id: "d1-4", time: "17:30", title: "老巴剎晚餐 (沙嗲街)", type: "food", desc: "從魚尾獅散步前往。趁人潮還沒擠滿前先吃晚餐，必點沙嗲串與叻沙。", imageUrl: "https://plus.unsplash.com/premium_photo-1769789257716-8dfe6899aa8e?w=640&fit=crop&q=80", icon: React.createElement(Utensils, {size: 16}), mapUrl: "https://maps.google.com/?q=Lau+Pa+Sat+Singapore" },
+            { id: "d1-5", time: "20:00", title: "第一場秀：金沙水舞秀", type: "show", desc: "吃飽後前往金沙購物中心門口看 20:00 的 Spectra 水舞秀。", imageUrl: "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=640&fit=crop&q=80", icon: React.createElement(Sun, {size: 16}), mapUrl: "https://maps.google.com/?q=Spectra+Light+Water+Show+Event+Plaza+Marina+Bay+Sands" },
+            { id: "d1-6", time: "20:45", title: "第二場秀：世界樹燈光秀", type: "show", desc: "看完水舞後，吹著冷氣穿過金沙酒店，前往後方的濱海灣花園看燈光秀。", imageUrl: "https://images.unsplash.com/photo-1516496636080-14fb876e029d?w=640&fit=crop&q=80", icon: React.createElement(Moon, {size: 16}), mapUrl: "https://maps.google.com/?q=Supertree+Grove+Gardens+by+the+Bay+Singapore" }
           ]
         },
         2: {
           title: "Day 2：聖淘沙大冒險",
           events: [
-            { id: "d2-1", time: "08:30", title: "亞坤咖椰吐司早餐", type: "food", desc: "吃道地新式早餐。ION Orchard 百貨分店。", imageUrl: "https://plus.unsplash.com/premium_photo-1695028377773-e3673040f2cc?w=640&fit=crop&q=80", icon: React.createElement(Utensils, {size: 16}) },
+            { id: "d2-1", time: "08:30", title: "亞坤咖椰吐司早餐", type: "food", desc: "吃道地新式早餐。ION Orchard 百貨分店。", imageUrl: "https://plus.unsplash.com/premium_photo-1695028377773-e3673040f2cc?w=640&fit=crop&q=80", icon: React.createElement(Utensils, {size: 16}), mapUrl: "https://maps.google.com/?q=Ya+Kun+Kaya+Toast+ION+Orchard+Singapore" },
             { id: "d2-2", time: "09:30", title: "出發聖淘沙", type: "transport", desc: "叫 Grab 直接開進聖淘沙。", icon: React.createElement(Car, {size: 16}) },
-            { id: "d2-3", time: "10:00", title: "聖淘沙斜坡滑車", type: "fun", desc: "趁早上人少先衝滑車！自己控制滑車下山。", imageUrl: "https://plus.unsplash.com/premium_photo-1697729420937-0ecb0ddb6e85?w=640&fit=crop&q=80", icon: React.createElement(Sun, {size: 16}) },
-            { id: "d2-4", time: "12:00", title: "馬來西亞美食街", type: "food", desc: "在室內美食街挑選午餐。", icon: React.createElement(Utensils, {size: 16}) },
-            { id: "d2-5a", time: "14:00", title: "🅰️ S.E.A. 海洋館", type: "fun", desc: "【A 組】全室內冷氣，各式海洋生物。適合帶小小孩的家庭。", imageUrl: "https://plus.unsplash.com/premium_photo-1682091915937-82cd2af226ed?w=640&fit=crop&q=80", icon: React.createElement(MapPin, {size: 16}) },
-            { id: "d2-5b", time: "14:00", title: "🅱️ 新加坡環球影城", type: "fun", desc: "【B 組】同時段分組行動！刺激遊樂設施與主題園區，適合大孩子和大人。", imageUrl: "https://images.unsplash.com/photo-1600664356348-10686526af4f?w=640&fit=crop&q=80", icon: React.createElement(Star, {size: 16}) },
+            { id: "d2-3", time: "10:00", title: "聖淘沙斜坡滑車", type: "fun", desc: "趁早上人少先衝滑車！自己控制滑車下山。", imageUrl: "https://plus.unsplash.com/premium_photo-1697729420937-0ecb0ddb6e85?w=640&fit=crop&q=80", icon: React.createElement(Sun, {size: 16}), mapUrl: "https://maps.google.com/?q=Skyline+Luge+Sentosa+Singapore" },
+            { id: "d2-4", time: "12:00", title: "馬來西亞美食街", type: "food", desc: "在室內美食街挑選午餐。", icon: React.createElement(Utensils, {size: 16}), mapUrl: "https://maps.google.com/?q=Malaysian+Food+Street+Sentosa+Singapore" },
+            { id: "d2-5a", time: "14:00", title: "🅰️ S.E.A. 海洋館", type: "fun", desc: "【A 組】全室內冷氣，各式海洋生物。適合帶小小孩的家庭。", imageUrl: "https://plus.unsplash.com/premium_photo-1682091915937-82cd2af226ed?w=640&fit=crop&q=80", icon: React.createElement(MapPin, {size: 16}), mapUrl: "https://maps.google.com/?q=S.E.A.+Aquarium+Sentosa+Singapore" },
+            { id: "d2-5b", time: "14:00", title: "🅱️ 新加坡環球影城", type: "fun", desc: "【B 組】同時段分組行動！刺激遊樂設施與主題園區，適合大孩子和大人。", imageUrl: "https://images.unsplash.com/photo-1600664356348-10686526af4f?w=640&fit=crop&q=80", icon: React.createElement(Star, {size: 16}), mapUrl: "https://maps.google.com/?q=Universal+Studios+Singapore" },
             { id: "d2-6", time: "18:00", title: "搭纜車離開聖淘沙", type: "transport", desc: "⏰ 最晚 18:00 離開！兩組會合後搭纜車到怡豐城 (VivoCity)，再叫 Grab 前往克拉碼頭。", icon: React.createElement(Car, {size: 16}) },
-            { id: "d2-7", time: "18:45", title: "克拉碼頭河畔散步", type: "camera", desc: "沿著新加坡河散步，欣賞彩色建築和河畔風光。", imageUrl: "https://images.unsplash.com/photo-1533629474297-061d8e0e4e0f?w=640&fit=crop&q=80", icon: React.createElement(Camera, {size: 16}) },
-            { id: "d2-8", time: "19:30", title: "珍寶海鮮大餐", type: "food", desc: "記得點辣椒螃蟹、炸饅頭 (Riverside Point 預約 19:30)。", imageUrl: "https://images.unsplash.com/photo-1720941001909-8523818a4a98?w=640&fit=crop&q=80", icon: React.createElement(Utensils, {size: 16}) }
+            { id: "d2-7", time: "18:45", title: "克拉碼頭河畔散步", type: "camera", desc: "沿著新加坡河散步，欣賞彩色建築和河畔風光。", imageUrl: "https://images.unsplash.com/photo-1533629474297-061d8e0e4e0f?w=640&fit=crop&q=80", icon: React.createElement(Camera, {size: 16}), mapUrl: "https://maps.google.com/?q=Clarke+Quay+Singapore" },
+            { id: "d2-8", time: "19:30", title: "珍寶海鮮大餐", type: "food", desc: "記得點辣椒螃蟹、炸饅頭 (Riverside Point 預約 19:30)。", imageUrl: "https://images.unsplash.com/photo-1720941001909-8523818a4a98?w=640&fit=crop&q=80", icon: React.createElement(Utensils, {size: 16}), mapUrl: "https://maps.google.com/?q=Jumbo+Seafood+Riverside+Point+Singapore" }
           ]
         },
         3: {
           title: "Day 3：探險與動物之夜",
           events: [
-            { id: "d3-1", time: "09:30", title: "小印度區", type: "shopping", desc: "參觀印度廟，去 Mustafa Centre 買伴手禮。", imageUrl: "https://images.unsplash.com/photo-1608005347570-57faf05a5aa4?w=640&fit=crop&q=80", icon: React.createElement(ShoppingBag, {size: 16}) },
-            { id: "d3-2", time: "11:30", title: "哈芝巷塗鴉街", type: "camera", desc: "充滿異國風情的彩繪巷弄。", imageUrl: "https://plus.unsplash.com/premium_photo-1697729417131-590adfb22068?w=640&fit=crop&q=80", icon: React.createElement(Camera, {size: 16}) },
-            { id: "d3-3", time: "13:00", title: "天天海南雞飯", type: "food", desc: "位於麥士威熟食中心。", imageUrl: "https://plus.unsplash.com/premium_photo-1667807522175-bc48128e951e?w=640&fit=crop&q=80", icon: React.createElement(Utensils, {size: 16}) },
-            { id: "d3-4", time: "14:30", title: "牛車水", type: "camera", desc: "逛「寶塔街」買平價紀念品。", imageUrl: "https://images.unsplash.com/photo-1628058703924-09a400fab694?w=640&fit=crop&q=80", icon: React.createElement(MapPin, {size: 16}) },
-            { id: "d3-5", time: "16:00", title: "下午茶", type: "food", desc: "在牛車水吃傳統雪花冰休息 (味香園)。", icon: React.createElement(Coffee, {size: 16}) },
+            { id: "d3-1", time: "09:30", title: "小印度區", type: "shopping", desc: "參觀印度廟，去 Mustafa Centre 買伴手禮。", imageUrl: "https://images.unsplash.com/photo-1608005347570-57faf05a5aa4?w=640&fit=crop&q=80", icon: React.createElement(ShoppingBag, {size: 16}), mapUrl: "https://maps.google.com/?q=Mustafa+Centre+Singapore" },
+            { id: "d3-2", time: "11:30", title: "哈芝巷塗鴉街", type: "camera", desc: "充滿異國風情的彩繪巷弄。", imageUrl: "https://plus.unsplash.com/premium_photo-1697729417131-590adfb22068?w=640&fit=crop&q=80", icon: React.createElement(Camera, {size: 16}), mapUrl: "https://maps.google.com/?q=Haji+Lane+Singapore" },
+            { id: "d3-3", time: "13:00", title: "天天海南雞飯", type: "food", desc: "位於麥士威熟食中心。", imageUrl: "https://plus.unsplash.com/premium_photo-1667807522175-bc48128e951e?w=640&fit=crop&q=80", icon: React.createElement(Utensils, {size: 16}), mapUrl: "https://maps.google.com/?q=Tian+Tian+Hainanese+Chicken+Rice+Maxwell+Food+Centre+Singapore" },
+            { id: "d3-4", time: "14:30", title: "牛車水", type: "camera", desc: "逛「寶塔街」買平價紀念品。", imageUrl: "https://images.unsplash.com/photo-1628058703924-09a400fab694?w=640&fit=crop&q=80", icon: React.createElement(MapPin, {size: 16}), mapUrl: "https://maps.google.com/?q=Pagoda+Street+Chinatown+Singapore" },
+            { id: "d3-5", time: "16:00", title: "下午茶", type: "food", desc: "在牛車水吃傳統雪花冰休息 (味香園)。", icon: React.createElement(Coffee, {size: 16}), mapUrl: "https://maps.google.com/?q=Mei+Heong+Yuen+Dessert+Chinatown+Singapore" },
             { id: "d3-6", time: "17:15", title: "前往夜間動物園", type: "transport", desc: "從牛車水叫 Grab 前往動物園。", icon: React.createElement(Car, {size: 16}) },
-            { id: "d3-7", time: "19:15", title: "夜間動物園", type: "fun", desc: "搭乘導覽車，在黑夜中觀賞動物。", imageUrl: "https://plus.unsplash.com/premium_photo-1700694170362-1a69ce85c546?w=640&fit=crop&q=80", icon: React.createElement(Sun, {size: 16}) }
+            { id: "d3-7", time: "19:15", title: "夜間動物園", type: "fun", desc: "搭乘導覽車，在黑夜中觀賞動物。", imageUrl: "https://plus.unsplash.com/premium_photo-1700694170362-1a69ce85c546?w=640&fit=crop&q=80", icon: React.createElement(Sun, {size: 16}), mapUrl: "https://maps.google.com/?q=Night+Safari+Singapore" }
           ]
         },
         4: {
@@ -63,11 +63,11 @@
           events: [
             { id: "d4-1", time: "09:30", title: "整理行李退房", type: "stay", desc: "享受悠閒早晨，整理行李。", icon: React.createElement(MapPin, {size: 16}) },
             { id: "d4-2", time: "10:30", title: "前往星耀樟宜", type: "transport", desc: "帶著行李移動到機場。", icon: React.createElement(Plane, {size: 16}) },
-            { id: "d4-3", time: "11:00", title: "星耀樟宜瀑布 & 採買", type: "shopping", desc: "看匯豐銀行雨漩渦，買斑斕蛋糕、鹹蛋魚皮。", imageUrl: "https://images.unsplash.com/photo-1709754954376-d47c56ac0dd5?w=640&fit=crop&q=80", icon: React.createElement(ShoppingBag, {size: 16}), directions: [
+            { id: "d4-3", time: "11:00", title: "星耀樟宜瀑布 & 採買", type: "shopping", desc: "看匯豐銀行雨漩渦，買斑斕蛋糕、鹹蛋魚皮。", imageUrl: "https://images.unsplash.com/photo-1709754954376-d47c56ac0dd5?w=640&fit=crop&q=80", icon: React.createElement(ShoppingBag, {size: 16}), mapUrl: "https://maps.google.com/?q=Jewel+Changi+Airport+Singapore", directions: [
               { from: "從第一航廈 (T1)", steps: "入境後在 Arrival Hall (L1) 直走，即可直通星耀樟宜北入口，步行約 2-3 分鐘。" },
               { from: "從第三航廈 (T3)", steps: "前往 Departure Hall (L2)，往 Crowne Plaza 方向走，經 Link Bridge 連通道步行約 5-10 分鐘抵達。" }
             ] },
-            { id: "d4-4", time: "12:00", title: "Shake Shack 午餐", type: "food", desc: "吃 Shake Shack 漢堡當最後一餐。", icon: React.createElement(Utensils, {size: 16}) },
+            { id: "d4-4", time: "12:00", title: "Shake Shack 午餐", type: "food", desc: "吃 Shake Shack 漢堡當最後一餐。", icon: React.createElement(Utensils, {size: 16}), mapUrl: "https://maps.google.com/?q=Shake+Shack+Jewel+Changi+Airport+Singapore" },
             { id: "d4-5", time: "14:25", title: "搭機回家", type: "transport", desc: "帶著滿滿回憶回家 (CI754)。", icon: React.createElement(Plane, {size: 16}) }
           ]
         }
@@ -106,6 +106,12 @@
                         <div className="flex items-center mb-1">
                           <span className="font-black text-blue-600 bg-blue-50 px-2 py-0.5 rounded text-sm mr-2 border border-blue-100">{event.time}</span>
                           <h3 className="font-bold text-gray-800 text-base">{event.title}</h3>
+                          {event.mapUrl && (
+                            <a href={event.mapUrl} target="_blank" rel="noopener noreferrer" className="ml-auto flex items-center gap-1 text-xs text-green-700 bg-green-50 hover:bg-green-100 border border-green-200 px-2 py-0.5 rounded-full transition-colors shrink-0" title="在 Google Maps 開啟">
+                              {React.createElement(ExternalLink, {size: 10})}
+                              <span>地圖</span>
+                            </a>
+                          )}
                         </div>
                         <p className="text-gray-500 text-xs sm:text-sm mb-2 leading-relaxed">{event.desc}</p>
                         {event.directions && (
